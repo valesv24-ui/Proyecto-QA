@@ -1,0 +1,48 @@
+{
+  "code": "CP-F-026",
+  "title": "Crear solicitud de levantamiento con adjunto",
+  "status": "Éxito",
+  "steps": [
+    {
+      "name": "Iniciar sesión como estudiante y abrir solicitudes",
+      "status": "Éxito",
+      "ms": 5037
+    },
+    {
+      "name": "Contar las solicitudes previas del estudiante",
+      "status": "Éxito",
+      "ms": 2250
+    },
+    {
+      "name": "Enviar vacío muestra errores y no crea la solicitud",
+      "status": "Éxito",
+      "ms": 1237
+    },
+    {
+      "name": "Elegir curso y requisito",
+      "status": "Éxito",
+      "ms": 1932
+    },
+    {
+      "name": "Elegir justificación por suficiencia",
+      "status": "Éxito",
+      "ms": 1072
+    },
+    {
+      "name": "Adjuntar PDF y verlo en el formulario",
+      "status": "Éxito",
+      "ms": 1869
+    },
+    {
+      "name": "Aceptar notas y enviar muestra confirmación de éxito",
+      "status": "Éxito",
+      "ms": 6554
+    },
+    {
+      "name": "La solicitud nueva aparece en «Mis solicitudes»",
+      "status": "Éxito",
+      "ms": 1265
+    }
+  ],
+  "date": "2026-12-03T20:50:00.387Z"
+}

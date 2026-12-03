@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\Users\mayke\Downloads\Proyecto-QA\siga\phpunit.xml" tests="3" assertions="19" errors="0" failures="0" skipped="0" time="18.784320">
+    <testsuite name="Feature" tests="3" assertions="19" errors="0" failures="0" skipped="0" time="18.784320">
+      <testsuite name="Tests\Feature\QA\IdentityAndAccessFunctionalTest" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php" tests="1" assertions="6" errors="0" failures="0" skipped="0" time="9.801311">
+        <testcase name="test_usuario_con_credenciales_validas_inicia_sesion_y_accede_al_dashboard" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php" line="39" class="Tests\Feature\QA\IdentityAndAccessFunctionalTest" classname="Tests.Feature.QA.IdentityAndAccessFunctionalTest" assertions="6" time="9.801311"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest.php" tests="1" assertions="8" errors="0" failures="0" skipped="0" time="6.931550">
+        <testcase name="test_flujo_completo_de_estados_registro_docencia_publicacion_con_historial" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest.php" line="128" class="Tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest" classname="Tests.Feature.QA.InboxWorkflowAndStatusFunctionalTest" assertions="8" time="6.931550"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\QA\WaiverRequestFunctionalTest" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\WaiverRequestFunctionalTest.php" tests="1" assertions="5" errors="0" failures="0" skipped="0" time="2.051458">
+        <testcase name="test_estudiante_presenta_solicitud_de_levantamiento_con_adjunto_y_fecha_estimada" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\WaiverRequestFunctionalTest.php" line="90" class="Tests\Feature\QA\WaiverRequestFunctionalTest" classname="Tests.Feature.QA.WaiverRequestFunctionalTest" assertions="5" time="2.051458"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>
