@@ -131,7 +131,7 @@ class JoseOrtizRecordSeeder extends Seeder
         DB::table('student_study_plan')->updateOrInsert(
             ['student_id' => $studentId, 'study_plan_id' => $planId],
             // Nivel 5: es el de las materias que está cursando.
-            ['current_level' => 5, 'created_at' => now(), 'updated_at' => now()],
+            ['current_level' => 5, 'created_at' => now()],
         );
     }
 
