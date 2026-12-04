@@ -1,0 +1,38 @@
+{
+  "code": "CP-F-025",
+  "title": "Inicio de sesión y acceso por rol",
+  "status": "Éxito",
+  "steps": [
+    {
+      "name": "Credenciales inválidas no permiten entrar",
+      "status": "Éxito",
+      "ms": 1586
+    },
+    {
+      "name": "Estudiante inicia sesión y llega al panel",
+      "status": "Éxito",
+      "ms": 3246
+    },
+    {
+      "name": "Estudiante ve su expediente y no ve la administración de roles",
+      "status": "Éxito",
+      "ms": 6
+    },
+    {
+      "name": "Estudiante ve sus pestañas de solicitudes",
+      "status": "Éxito",
+      "ms": 1454
+    },
+    {
+      "name": "Estudiante recibe 403 al abrir /roles",
+      "status": "Éxito",
+      "ms": 1558
+    },
+    {
+      "name": "Registro inicia sesión y ve la bandeja de revisión",
+      "status": "Éxito",
+      "ms": 5080
+    }
+  ],
+  "date": "2026-12-03T20:49:38.005Z"
+}

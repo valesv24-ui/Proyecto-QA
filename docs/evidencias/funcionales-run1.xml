@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="24" assertions="90" errors="2" failures="2" skipped="0" time="19.210455">
+    <testsuite name="Tests\Feature\QA\AcademicRecordAndApiFunctionalTest" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\AcademicRecordAndApiFunctionalTest.php" tests="2" assertions="10" errors="0" failures="0" skipped="0" time="1.031402">
+      <testcase name="test_estudiante_consulta_su_expediente_academico_con_cursos_y_creditos" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\AcademicRecordAndApiFunctionalTest.php" line="48" class="Tests\Feature\QA\AcademicRecordAndApiFunctionalTest" classname="Tests.Feature.QA.AcademicRecordAndApiFunctionalTest" assertions="1" time="0.923319"/>
+      <testcase name="test_api_jwt_autentica_estudiante_y_devuelve_sus_solicitudes_con_fecha_estimada" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\AcademicRecordAndApiFunctionalTest.php" line="98" class="Tests\Feature\QA\AcademicRecordAndApiFunctionalTest" classname="Tests.Feature.QA.AcademicRecordAndApiFunctionalTest" assertions="9" time="0.108083"/>
+    </testsuite>
+    <testsuite name="Tests\Feature\QA\IdentityAndAccessFunctionalTest" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php" tests="5" assertions="15" errors="0" failures="2" skipped="0" time="13.647521">
+      <testcase name="test_usuario_con_credenciales_validas_inicia_sesion_y_accede_al_dashboard" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php" line="39" class="Tests\Feature\QA\IdentityAndAccessFunctionalTest" classname="Tests.Feature.QA.IdentityAndAccessFunctionalTest" assertions="6" time="0.296433"/>
+      <testcase name="test_rechaza_inicio_de_sesion_con_contrasena_incorrecta" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php" line="59" class="Tests\Feature\QA\IdentityAndAccessFunctionalTest" classname="Tests.Feature.QA.IdentityAndAccessFunctionalTest" assertions="2" time="0.263313"/>
+      <testcase name="test_rol_estudiante_accede_a_sus_modulos_y_recibe_403_en_vistas_administrativas" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php" line="76" class="Tests\Feature\QA\IdentityAndAccessFunctionalTest" classname="Tests.Feature.QA.IdentityAndAccessFunctionalTest" assertions="1" time="9.109760">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\QA\IdentityAndAccessFunctionalTest::test_rol_estudiante_accede_a_sus_modulos_y_recibe_403_en_vistas_administrativas&#13;
+Expected response status code [200] but received 500.
+Failed asserting that 500 is identical to 200.&#13;
+&#13;
+The following exception occurred during the last request:
+
+Illuminate\Foundation\ViteManifestNotFoundException: Vite manifest not found at: C:\Users\mayke\Downloads\Proyecto-QA\siga\public\build/manifest.json in C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Vite.php:974
+Stack trace:
+#0 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Vite.php(398): Illuminate\Foundation\Vite-&gt;manifest('build')
+#1 C:\Users\mayke\Downloads\Proyecto-QA\siga\storage\framework\views\449795ddd6ff47459404076a91a1a541.php(17): Illuminate\Foundation\Vite-&gt;__invoke(Object(Illuminate\Support\Collection))
+#2 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(127): require('C:\\Users\\mayke\\...')
+#3 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(128): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#4 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\PhpEngine.php(57): Illuminate\Filesystem\Filesystem-&gt;getRequire('C:\\Users\\mayke\\...', Array)
+#5 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(22): Illuminate\View\Engines\PhpEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#6 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\CompilerEngine.php(76): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#7 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(10): Illuminate\View\Engines\CompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#8 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(208): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#9 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(191): Illuminate\View\View-&gt;getContents()
+#10 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(160): Illuminate\View\View-&gt;renderContents()
+#11 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Concerns\ManagesComponents.php(103): Illuminate\View\View-&gt;render()
+#12 C:\Users\mayke\Downloads\Proyecto-QA\siga\storage\framework\views\1d63b7e323d60775dc2dde749f0a5eaa.php(18): Illuminate\View\Factory-&gt;renderComponent()
+#13 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(127): require('C:\\Users\\mayke\\...')
+#14 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(128): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#15 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\PhpEngine.php(57): Illuminate\Filesystem\Filesystem-&gt;getRequire('C:\\Users\\mayke\\...', Array)
+#16 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(22): Illuminate\View\Engines\PhpEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#17 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\CompilerEngine.php(76): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#18 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(10): Illuminate\View\Engines\CompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#19 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(208): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#20 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(191): Illuminate\View\View-&gt;getContents()
+#21 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(160): Illuminate\View\View-&gt;renderContents()
+#22 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Compilers\BladeCompiler.php(363): Illuminate\View\View-&gt;render()
+#23 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Support\Facades\Facade.php(364): Illuminate\View\Compilers\BladeCompiler::render('    &lt;?php $layo...', Array)
+#24 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\SupportPageComponents.php(164): Illuminate\Support\Facades\Facade::__callStatic('render', Array)
+#25 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\HandlesPageComponents.php(26): Livewire\Features\SupportPageComponents\SupportPageComponents::renderContentsIntoLayout('&lt;div wire:snaps...', Object(Livewire\Features\SupportPageComponents\PageComponentConfig))
+#26 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): Livewire\Component-&gt;__invoke()
+#27 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(276): Illuminate\Routing\ControllerDispatcher-&gt;dispatch(Object(Illuminate\Routing\Route), Object(Src\StudentRequests\StudentRequest\Presentation\Livewire\StudentRequestComponent), '__invoke')
+#28 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(216): Illuminate\Routing\Route-&gt;runController()
+#29 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(835): Illuminate\Routing\Route-&gt;run()
+#30 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router-&gt;Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#31 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\EnsureEmailIsVerified.php(41): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#32 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\EnsureEmailIsVerified-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#33 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(52): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#34 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#35 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\Authenticate.php(63): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#36 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\Authenticate-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#37 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestForgery.php(104): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#38 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestForgery-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#39 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Middleware\ShareErrorsFromSession.php(48): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#40 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\View\Middleware\ShareErrorsFromSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#41 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(120): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#42 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(63): Illuminate\Session\Middleware\StartSession-&gt;handleStatefulRequest(Object(Illuminate\Http\Request), Object(Illuminate\Session\Store), Object(Closure))
+#43 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Session\Middleware\StartSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#44 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse.php(36): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#45 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#46 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\EncryptCookies.php(74): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#47 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\EncryptCookies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#48 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#49 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(834): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#50 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(813): Illuminate\Routing\Router-&gt;runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#51 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(777): Illuminate\Routing\Router-&gt;runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#52 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(766): Illuminate\Routing\Router-&gt;dispatchToRoute(Object(Illuminate\Http\Request))
+#53 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router-&gt;dispatch(Object(Illuminate\Http\Request))
+#54 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel-&gt;Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#55 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware.php(19): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#56 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Livewire\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#57 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#58 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#59 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#60 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#61 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#62 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#63 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#64 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#65 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(110): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#66 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#67 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#68 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#69 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#70 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#71 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#72 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#73 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(28): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#74 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#75 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#76 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#77 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel-&gt;sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#78 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(638): Illuminate\Foundation\Http\Kernel-&gt;handle(Object(Illuminate\Http\Request))
+#79 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(368): Illuminate\Foundation\Testing\TestCase-&gt;call('GET', 'http://localhos...', Array, Array, Array, Array)
+#80 C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php(84): Illuminate\Foundation\Testing\TestCase-&gt;get('http://localhos...')
+#81 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1346): Tests\Feature\QA\IdentityAndAccessFunctionalTest-&gt;test_rol_estudiante_accede_a_sus_modulos_y_recibe_403_en_vistas_administrativas()
+#82 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1383): PHPUnit\Framework\TestCase-&gt;invokeTestMethod('test_rol_estudi...', Array)
+#83 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(521): PHPUnit\Framework\TestCase-&gt;runTest()
+#84 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(98): PHPUnit\Framework\TestCase-&gt;runBare()
+#85 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(361): PHPUnit\Framework\TestRunner-&gt;run(Object(Tests\Feature\QA\IdentityAndAccessFunctionalTest))
+#86 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestCase-&gt;run()
+#87 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestSuite-&gt;run()
+#88 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite-&gt;run()
+#89 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner-&gt;run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#90 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application-&gt;run(Array)
+#91 {main}
+
+Next Illuminate\View\ViewException: Vite manifest not found at: C:\Users\mayke\Downloads\Proyecto-QA\siga\public\build/manifest.json (View: C:\Users\mayke\Downloads\Proyecto-QA\siga\resources\views\components\layouts\dashboard.blade.php) in C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Vite.php:974
+Stack trace:
+#0 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(58): Illuminate\View\Engines\CompilerEngine-&gt;handleViewException(Object(Illuminate\Foundation\ViteManifestNotFoundException), 2)
+#1 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\PhpEngine.php(59): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;handleViewException(Object(Illuminate\Foundation\ViteManifestNotFoundException), 2)
+#2 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(22): Illuminate\View\Engines\PhpEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#3 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\CompilerEngine.php(76): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#4 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(10): Illuminate\View\Engines\CompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#5 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(208): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#6 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(191): Illuminate\View\View-&gt;getContents()
+#7 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(160): Illuminate\View\View-&gt;renderContents()
+#8 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Concerns\ManagesComponents.php(103): Illuminate\View\View-&gt;render()
+#9 C:\Users\mayke\Downloads\Proyecto-QA\siga\storage\framework\views\1d63b7e323d60775dc2dde749f0a5eaa.php(18): Illuminate\View\Factory-&gt;renderComponent()
+#10 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(127): require('C:\\Users\\mayke\\...')
+#11 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(128): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#12 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\PhpEngine.php(57): Illuminate\Filesystem\Filesystem-&gt;getRequire('C:\\Users\\mayke\\...', Array)
+#13 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(22): Illuminate\View\Engines\PhpEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#14 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\CompilerEngine.php(76): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#15 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(10): Illuminate\View\Engines\CompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#16 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(208): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#17 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(191): Illuminate\View\View-&gt;getContents()
+#18 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(160): Illuminate\View\View-&gt;renderContents()
+#19 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Compilers\BladeCompiler.php(363): Illuminate\View\View-&gt;render()
+#20 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Support\Facades\Facade.php(364): Illuminate\View\Compilers\BladeCompiler::render('    &lt;?php $layo...', Array)
+#21 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\SupportPageComponents.php(164): Illuminate\Support\Facades\Facade::__callStatic('render', Array)
+#22 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\HandlesPageComponents.php(26): Livewire\Features\SupportPageComponents\SupportPageComponents::renderContentsIntoLayout('&lt;div wire:snaps...', Object(Livewire\Features\SupportPageComponents\PageComponentConfig))
+#23 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): Livewire\Component-&gt;__invoke()
+#24 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(276): Illuminate\Routing\ControllerDispatcher-&gt;dispatch(Object(Illuminate\Routing\Route), Object(Src\StudentRequests\StudentRequest\Presentation\Livewire\StudentRequestComponent), '__invoke')
+#25 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(216): Illuminate\Routing\Route-&gt;runController()
+#26 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(835): Illuminate\Routing\Route-&gt;run()
+#27 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router-&gt;Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#28 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\EnsureEmailIsVerified.php(41): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#29 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\EnsureEmailIsVerified-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#30 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(52): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#31 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#32 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\Authenticate.php(63): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#33 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\Authenticate-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#34 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestForgery.php(104): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#35 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestForgery-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#36 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Middleware\ShareErrorsFromSession.php(48): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#37 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\View\Middleware\ShareErrorsFromSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#38 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(120): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#39 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(63): Illuminate\Session\Middleware\StartSession-&gt;handleStatefulRequest(Object(Illuminate\Http\Request), Object(Illuminate\Session\Store), Object(Closure))
+#40 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Session\Middleware\StartSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#41 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse.php(36): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#42 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#43 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\EncryptCookies.php(74): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#44 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\EncryptCookies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#45 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#46 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(834): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#47 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(813): Illuminate\Routing\Router-&gt;runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#48 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(777): Illuminate\Routing\Router-&gt;runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#49 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(766): Illuminate\Routing\Router-&gt;dispatchToRoute(Object(Illuminate\Http\Request))
+#50 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router-&gt;dispatch(Object(Illuminate\Http\Request))
+#51 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel-&gt;Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#52 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware.php(19): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#53 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Livewire\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#54 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#55 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#56 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#57 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#58 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#59 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#60 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#61 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#62 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(110): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#63 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#64 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#65 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#66 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#67 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#68 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#69 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#70 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(28): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#71 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#72 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#73 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#74 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel-&gt;sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#75 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(638): Illuminate\Foundation\Http\Kernel-&gt;handle(Object(Illuminate\Http\Request))
+#76 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(368): Illuminate\Foundation\Testing\TestCase-&gt;call('GET', 'http://localhos...', Array, Array, Array, Array)
+#77 C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php(84): Illuminate\Foundation\Testing\TestCase-&gt;get('http://localhos...')
+#78 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1346): Tests\Feature\QA\IdentityAndAccessFunctionalTest-&gt;test_rol_estudiante_accede_a_sus_modulos_y_recibe_403_en_vistas_administrativas()
+#79 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1383): PHPUnit\Framework\TestCase-&gt;invokeTestMethod('test_rol_estudi...', Array)
+#80 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(521): PHPUnit\Framework\TestCase-&gt;runTest()
+#81 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(98): PHPUnit\Framework\TestCase-&gt;runBare()
+#82 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(361): PHPUnit\Framework\TestRunner-&gt;run(Object(Tests\Feature\QA\IdentityAndAccessFunctionalTest))
+#83 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestCase-&gt;run()
+#84 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestSuite-&gt;run()
+#85 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite-&gt;run()
+#86 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner-&gt;run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#87 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application-&gt;run(Array)
+#88 {main}
+
+Next Illuminate\View\ViewException: Vite manifest not found at: C:\Users\mayke\Downloads\Proyecto-QA\siga\public\build/manifest.json (View: C:\Users\mayke\Downloads\Proyecto-QA\siga\resources\views\components\layouts\dashboard.blade.php) (View: C:\Users\mayke\Downloads\Proyecto-QA\siga\resources\views\components\layouts\dashboard.blade.php) in C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Vite.php:974
+Stack trace:
+#0 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(58): Illuminate\View\Engines\CompilerEngine-&gt;handleViewException(Object(Illuminate\View\ViewException), 1)
+#1 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\PhpEngine.php(59): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;handleViewException(Object(Illuminate\View\ViewException), 1)
+#2 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(22): Illuminate\View\Engines\PhpEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#3 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\CompilerEngine.php(76): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#4 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(10): Illuminate\View\Engines\CompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#5 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(208): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#6 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(191): Illuminate\View\View-&gt;getContents()
+#7 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(160): Illuminate\View\View-&gt;renderContents()
+#8 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Compilers\BladeCompiler.php(363): Illuminate\View\View-&gt;render()
+#9 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Support\Facades\Facade.php(364): Illuminate\View\Compilers\BladeCompiler::render('    &lt;?php $layo...', Array)
+#10 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\SupportPageComponents.php(164): Illuminate\Support\Facades\Facade::__callStatic('render', Array)
+#11 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\HandlesPageComponents.php(26): Livewire\Features\SupportPageComponents\SupportPageComponents::renderContentsIntoLayout('&lt;div wire:snaps...', Object(Livewire\Features\SupportPageComponents\PageComponentConfig))
+#12 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): Livewire\Component-&gt;__invoke()
+#13 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(276): Illuminate\Routing\ControllerDispatcher-&gt;dispatch(Object(Illuminate\Routing\Route), Object(Src\StudentRequests\StudentRequest\Presentation\Livewire\StudentRequestComponent), '__invoke')
+#14 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(216): Illuminate\Routing\Route-&gt;runController()
+#15 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(835): Illuminate\Routing\Route-&gt;run()
+#16 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router-&gt;Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#17 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\EnsureEmailIsVerified.php(41): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#18 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\EnsureEmailIsVerified-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#19 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(52): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#20 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#21 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\Authenticate.php(63): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#22 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\Authenticate-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#23 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestForgery.php(104): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#24 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestForgery-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#25 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Middleware\ShareErrorsFromSession.php(48): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#26 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\View\Middleware\ShareErrorsFromSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#27 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(120): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#28 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(63): Illuminate\Session\Middleware\StartSession-&gt;handleStatefulRequest(Object(Illuminate\Http\Request), Object(Illuminate\Session\Store), Object(Closure))
+#29 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Session\Middleware\StartSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#30 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse.php(36): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#31 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#32 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\EncryptCookies.php(74): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#33 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\EncryptCookies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#34 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#35 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(834): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#36 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(813): Illuminate\Routing\Router-&gt;runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#37 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(777): Illuminate\Routing\Router-&gt;runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#38 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(766): Illuminate\Routing\Router-&gt;dispatchToRoute(Object(Illuminate\Http\Request))
+#39 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router-&gt;dispatch(Object(Illuminate\Http\Request))
+#40 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel-&gt;Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#41 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware.php(19): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#42 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Livewire\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#43 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#44 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#45 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#46 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#47 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#48 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#49 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#50 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#51 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(110): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#52 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#53 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#54 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#55 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#56 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#57 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#58 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#59 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(28): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#60 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#61 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#62 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#63 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel-&gt;sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#64 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(638): Illuminate\Foundation\Http\Kernel-&gt;handle(Object(Illuminate\Http\Request))
+#65 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(368): Illuminate\Foundation\Testing\TestCase-&gt;call('GET', 'http://localhos...', Array, Array, Array, Array)
+#66 C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php(84): Illuminate\Foundation\Testing\TestCase-&gt;get('http://localhos...')
+#67 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1346): Tests\Feature\QA\IdentityAndAccessFunctionalTest-&gt;test_rol_estudiante_accede_a_sus_modulos_y_recibe_403_en_vistas_administrativas()
+#68 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1383): PHPUnit\Framework\TestCase-&gt;invokeTestMethod('test_rol_estudi...', Array)
+#69 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(521): PHPUnit\Framework\TestCase-&gt;runTest()
+#70 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(98): PHPUnit\Framework\TestCase-&gt;runBare()
+#71 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(361): PHPUnit\Framework\TestRunner-&gt;run(Object(Tests\Feature\QA\IdentityAndAccessFunctionalTest))
+#72 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestCase-&gt;run()
+#73 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestSuite-&gt;run()
+#74 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite-&gt;run()
+#75 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner-&gt;run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#76 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application-&gt;run(Array)
+#77 {main}
+
+----------------------------------------------------------------------------------
+
+Vite manifest not found at: C:\Users\mayke\Downloads\Proyecto-QA\siga\public\build/manifest.json (View: C:\Users\mayke\Downloads\Proyecto-QA\siga\resources\views\components\layouts\dashboard.blade.php) (View: C:\Users\mayke\Downloads\Proyecto-QA\siga\resources\views\components\layouts\dashboard.blade.php)
+&#13;
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:46
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:183
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php:85</failure>
+      </testcase>
+      <testcase name="test_roles_coordinadora_registro_y_docencia_acceden_segun_sus_permisos" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php" line="101" class="Tests\Feature\QA\IdentityAndAccessFunctionalTest" classname="Tests.Feature.QA.IdentityAndAccessFunctionalTest" assertions="1" time="3.883836">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\QA\IdentityAndAccessFunctionalTest::test_roles_coordinadora_registro_y_docencia_acceden_segun_sus_permisos&#13;
+Expected response status code [200] but received 500.
+Failed asserting that 500 is identical to 200.&#13;
+&#13;
+The following exception occurred during the last request:
+
+Illuminate\Foundation\ViteManifestNotFoundException: Vite manifest not found at: C:\Users\mayke\Downloads\Proyecto-QA\siga\public\build/manifest.json in C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Vite.php:974
+Stack trace:
+#0 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Vite.php(398): Illuminate\Foundation\Vite-&gt;manifest('build')
+#1 C:\Users\mayke\Downloads\Proyecto-QA\siga\storage\framework\views\449795ddd6ff47459404076a91a1a541.php(17): Illuminate\Foundation\Vite-&gt;__invoke(Object(Illuminate\Support\Collection))
+#2 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(127): require('C:\\Users\\mayke\\...')
+#3 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(128): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#4 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\PhpEngine.php(57): Illuminate\Filesystem\Filesystem-&gt;getRequire('C:\\Users\\mayke\\...', Array)
+#5 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(22): Illuminate\View\Engines\PhpEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#6 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\CompilerEngine.php(76): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#7 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(10): Illuminate\View\Engines\CompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#8 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(208): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#9 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(191): Illuminate\View\View-&gt;getContents()
+#10 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(160): Illuminate\View\View-&gt;renderContents()
+#11 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Concerns\ManagesComponents.php(103): Illuminate\View\View-&gt;render()
+#12 C:\Users\mayke\Downloads\Proyecto-QA\siga\storage\framework\views\1d63b7e323d60775dc2dde749f0a5eaa.php(18): Illuminate\View\Factory-&gt;renderComponent()
+#13 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(127): require('C:\\Users\\mayke\\...')
+#14 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(128): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#15 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\PhpEngine.php(57): Illuminate\Filesystem\Filesystem-&gt;getRequire('C:\\Users\\mayke\\...', Array)
+#16 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(22): Illuminate\View\Engines\PhpEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#17 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\CompilerEngine.php(76): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#18 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(10): Illuminate\View\Engines\CompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#19 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(208): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#20 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(191): Illuminate\View\View-&gt;getContents()
+#21 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(160): Illuminate\View\View-&gt;renderContents()
+#22 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Compilers\BladeCompiler.php(363): Illuminate\View\View-&gt;render()
+#23 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Support\Facades\Facade.php(364): Illuminate\View\Compilers\BladeCompiler::render('    &lt;?php $layo...', Array)
+#24 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\SupportPageComponents.php(164): Illuminate\Support\Facades\Facade::__callStatic('render', Array)
+#25 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\HandlesPageComponents.php(26): Livewire\Features\SupportPageComponents\SupportPageComponents::renderContentsIntoLayout('&lt;div wire:snaps...', Object(Livewire\Features\SupportPageComponents\PageComponentConfig))
+#26 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): Livewire\Component-&gt;__invoke()
+#27 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(276): Illuminate\Routing\ControllerDispatcher-&gt;dispatch(Object(Illuminate\Routing\Route), Object(Src\StudentRequests\WaiverRule\Presentation\Livewire\WaiverRuleComponent), '__invoke')
+#28 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(216): Illuminate\Routing\Route-&gt;runController()
+#29 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(835): Illuminate\Routing\Route-&gt;run()
+#30 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router-&gt;Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#31 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\EnsureEmailIsVerified.php(41): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#32 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\EnsureEmailIsVerified-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#33 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(52): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#34 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#35 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\Authenticate.php(63): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#36 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\Authenticate-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#37 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestForgery.php(104): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#38 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestForgery-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#39 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Middleware\ShareErrorsFromSession.php(48): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#40 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\View\Middleware\ShareErrorsFromSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#41 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(120): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#42 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(63): Illuminate\Session\Middleware\StartSession-&gt;handleStatefulRequest(Object(Illuminate\Http\Request), Object(Illuminate\Session\Store), Object(Closure))
+#43 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Session\Middleware\StartSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#44 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse.php(36): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#45 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#46 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\EncryptCookies.php(74): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#47 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\EncryptCookies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#48 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#49 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(834): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#50 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(813): Illuminate\Routing\Router-&gt;runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#51 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(777): Illuminate\Routing\Router-&gt;runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#52 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(766): Illuminate\Routing\Router-&gt;dispatchToRoute(Object(Illuminate\Http\Request))
+#53 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router-&gt;dispatch(Object(Illuminate\Http\Request))
+#54 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel-&gt;Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#55 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware.php(19): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#56 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Livewire\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#57 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#58 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#59 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#60 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#61 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#62 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#63 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#64 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#65 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(110): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#66 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#67 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#68 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#69 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#70 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#71 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#72 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#73 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(28): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#74 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#75 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#76 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#77 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel-&gt;sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#78 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(638): Illuminate\Foundation\Http\Kernel-&gt;handle(Object(Illuminate\Http\Request))
+#79 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(368): Illuminate\Foundation\Testing\TestCase-&gt;call('GET', 'http://localhos...', Array, Array, Array, Array)
+#80 C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php(108): Illuminate\Foundation\Testing\TestCase-&gt;get('http://localhos...')
+#81 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1346): Tests\Feature\QA\IdentityAndAccessFunctionalTest-&gt;test_roles_coordinadora_registro_y_docencia_acceden_segun_sus_permisos()
+#82 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1383): PHPUnit\Framework\TestCase-&gt;invokeTestMethod('test_roles_coor...', Array)
+#83 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(521): PHPUnit\Framework\TestCase-&gt;runTest()
+#84 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(98): PHPUnit\Framework\TestCase-&gt;runBare()
+#85 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(361): PHPUnit\Framework\TestRunner-&gt;run(Object(Tests\Feature\QA\IdentityAndAccessFunctionalTest))
+#86 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestCase-&gt;run()
+#87 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestSuite-&gt;run()
+#88 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite-&gt;run()
+#89 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner-&gt;run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#90 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application-&gt;run(Array)
+#91 {main}
+
+Next Illuminate\View\ViewException: Vite manifest not found at: C:\Users\mayke\Downloads\Proyecto-QA\siga\public\build/manifest.json (View: C:\Users\mayke\Downloads\Proyecto-QA\siga\resources\views\components\layouts\dashboard.blade.php) in C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Vite.php:974
+Stack trace:
+#0 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(58): Illuminate\View\Engines\CompilerEngine-&gt;handleViewException(Object(Illuminate\Foundation\ViteManifestNotFoundException), 2)
+#1 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\PhpEngine.php(59): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;handleViewException(Object(Illuminate\Foundation\ViteManifestNotFoundException), 2)
+#2 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(22): Illuminate\View\Engines\PhpEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#3 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\CompilerEngine.php(76): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#4 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(10): Illuminate\View\Engines\CompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#5 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(208): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#6 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(191): Illuminate\View\View-&gt;getContents()
+#7 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(160): Illuminate\View\View-&gt;renderContents()
+#8 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Concerns\ManagesComponents.php(103): Illuminate\View\View-&gt;render()
+#9 C:\Users\mayke\Downloads\Proyecto-QA\siga\storage\framework\views\1d63b7e323d60775dc2dde749f0a5eaa.php(18): Illuminate\View\Factory-&gt;renderComponent()
+#10 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(127): require('C:\\Users\\mayke\\...')
+#11 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Filesystem\Filesystem.php(128): Illuminate\Filesystem\Filesystem::Illuminate\Filesystem\{closure}()
+#12 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\PhpEngine.php(57): Illuminate\Filesystem\Filesystem-&gt;getRequire('C:\\Users\\mayke\\...', Array)
+#13 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(22): Illuminate\View\Engines\PhpEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#14 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\CompilerEngine.php(76): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#15 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(10): Illuminate\View\Engines\CompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#16 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(208): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#17 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(191): Illuminate\View\View-&gt;getContents()
+#18 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(160): Illuminate\View\View-&gt;renderContents()
+#19 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Compilers\BladeCompiler.php(363): Illuminate\View\View-&gt;render()
+#20 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Support\Facades\Facade.php(364): Illuminate\View\Compilers\BladeCompiler::render('    &lt;?php $layo...', Array)
+#21 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\SupportPageComponents.php(164): Illuminate\Support\Facades\Facade::__callStatic('render', Array)
+#22 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\HandlesPageComponents.php(26): Livewire\Features\SupportPageComponents\SupportPageComponents::renderContentsIntoLayout('&lt;div wire:snaps...', Object(Livewire\Features\SupportPageComponents\PageComponentConfig))
+#23 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): Livewire\Component-&gt;__invoke()
+#24 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(276): Illuminate\Routing\ControllerDispatcher-&gt;dispatch(Object(Illuminate\Routing\Route), Object(Src\StudentRequests\WaiverRule\Presentation\Livewire\WaiverRuleComponent), '__invoke')
+#25 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(216): Illuminate\Routing\Route-&gt;runController()
+#26 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(835): Illuminate\Routing\Route-&gt;run()
+#27 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router-&gt;Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#28 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\EnsureEmailIsVerified.php(41): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#29 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\EnsureEmailIsVerified-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#30 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(52): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#31 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#32 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\Authenticate.php(63): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#33 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\Authenticate-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#34 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestForgery.php(104): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#35 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestForgery-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#36 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Middleware\ShareErrorsFromSession.php(48): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#37 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\View\Middleware\ShareErrorsFromSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#38 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(120): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#39 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(63): Illuminate\Session\Middleware\StartSession-&gt;handleStatefulRequest(Object(Illuminate\Http\Request), Object(Illuminate\Session\Store), Object(Closure))
+#40 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Session\Middleware\StartSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#41 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse.php(36): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#42 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#43 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\EncryptCookies.php(74): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#44 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\EncryptCookies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#45 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#46 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(834): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#47 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(813): Illuminate\Routing\Router-&gt;runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#48 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(777): Illuminate\Routing\Router-&gt;runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#49 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(766): Illuminate\Routing\Router-&gt;dispatchToRoute(Object(Illuminate\Http\Request))
+#50 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router-&gt;dispatch(Object(Illuminate\Http\Request))
+#51 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel-&gt;Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#52 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware.php(19): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#53 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Livewire\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#54 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#55 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#56 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#57 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#58 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#59 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#60 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#61 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#62 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(110): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#63 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#64 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#65 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#66 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#67 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#68 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#69 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#70 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(28): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#71 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#72 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#73 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#74 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel-&gt;sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#75 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(638): Illuminate\Foundation\Http\Kernel-&gt;handle(Object(Illuminate\Http\Request))
+#76 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(368): Illuminate\Foundation\Testing\TestCase-&gt;call('GET', 'http://localhos...', Array, Array, Array, Array)
+#77 C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php(108): Illuminate\Foundation\Testing\TestCase-&gt;get('http://localhos...')
+#78 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1346): Tests\Feature\QA\IdentityAndAccessFunctionalTest-&gt;test_roles_coordinadora_registro_y_docencia_acceden_segun_sus_permisos()
+#79 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1383): PHPUnit\Framework\TestCase-&gt;invokeTestMethod('test_roles_coor...', Array)
+#80 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(521): PHPUnit\Framework\TestCase-&gt;runTest()
+#81 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(98): PHPUnit\Framework\TestCase-&gt;runBare()
+#82 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(361): PHPUnit\Framework\TestRunner-&gt;run(Object(Tests\Feature\QA\IdentityAndAccessFunctionalTest))
+#83 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestCase-&gt;run()
+#84 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestSuite-&gt;run()
+#85 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite-&gt;run()
+#86 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner-&gt;run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#87 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application-&gt;run(Array)
+#88 {main}
+
+Next Illuminate\View\ViewException: Vite manifest not found at: C:\Users\mayke\Downloads\Proyecto-QA\siga\public\build/manifest.json (View: C:\Users\mayke\Downloads\Proyecto-QA\siga\resources\views\components\layouts\dashboard.blade.php) (View: C:\Users\mayke\Downloads\Proyecto-QA\siga\resources\views\components\layouts\dashboard.blade.php) in C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Vite.php:974
+Stack trace:
+#0 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(58): Illuminate\View\Engines\CompilerEngine-&gt;handleViewException(Object(Illuminate\View\ViewException), 1)
+#1 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\PhpEngine.php(59): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;handleViewException(Object(Illuminate\View\ViewException), 1)
+#2 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(22): Illuminate\View\Engines\PhpEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#3 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Engines\CompilerEngine.php(76): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;evaluatePath('C:\\Users\\mayke\\...', Array)
+#4 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\ExtendBlade\ExtendedCompilerEngine.php(10): Illuminate\View\Engines\CompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#5 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(208): Livewire\Mechanisms\ExtendBlade\ExtendedCompilerEngine-&gt;get('C:\\Users\\mayke\\...', Array)
+#6 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(191): Illuminate\View\View-&gt;getContents()
+#7 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\View.php(160): Illuminate\View\View-&gt;renderContents()
+#8 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Compilers\BladeCompiler.php(363): Illuminate\View\View-&gt;render()
+#9 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Support\Facades\Facade.php(364): Illuminate\View\Compilers\BladeCompiler::render('    &lt;?php $layo...', Array)
+#10 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\SupportPageComponents.php(164): Illuminate\Support\Facades\Facade::__callStatic('render', Array)
+#11 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportPageComponents\HandlesPageComponents.php(26): Livewire\Features\SupportPageComponents\SupportPageComponents::renderContentsIntoLayout('&lt;div wire:snaps...', Object(Livewire\Features\SupportPageComponents\PageComponentConfig))
+#12 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): Livewire\Component-&gt;__invoke()
+#13 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(276): Illuminate\Routing\ControllerDispatcher-&gt;dispatch(Object(Illuminate\Routing\Route), Object(Src\StudentRequests\WaiverRule\Presentation\Livewire\WaiverRuleComponent), '__invoke')
+#14 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php(216): Illuminate\Routing\Route-&gt;runController()
+#15 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(835): Illuminate\Routing\Route-&gt;run()
+#16 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router-&gt;Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#17 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\EnsureEmailIsVerified.php(41): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#18 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\EnsureEmailIsVerified-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#19 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(52): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#20 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#21 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Auth\Middleware\Authenticate.php(63): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#22 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\Authenticate-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#23 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestForgery.php(104): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#24 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestForgery-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#25 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\View\Middleware\ShareErrorsFromSession.php(48): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#26 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\View\Middleware\ShareErrorsFromSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#27 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(120): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#28 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Session\Middleware\StartSession.php(63): Illuminate\Session\Middleware\StartSession-&gt;handleStatefulRequest(Object(Illuminate\Http\Request), Object(Illuminate\Session\Store), Object(Closure))
+#29 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Session\Middleware\StartSession-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#30 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse.php(36): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#31 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#32 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Cookie\Middleware\EncryptCookies.php(74): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#33 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Cookie\Middleware\EncryptCookies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#34 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#35 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(834): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#36 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(813): Illuminate\Routing\Router-&gt;runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#37 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(777): Illuminate\Routing\Router-&gt;runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#38 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php(766): Illuminate\Routing\Router-&gt;dispatchToRoute(Object(Illuminate\Http\Request))
+#39 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router-&gt;dispatch(Object(Illuminate\Http\Request))
+#40 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel-&gt;Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#41 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware.php(19): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#42 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Livewire\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#43 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#44 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#45 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#46 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(38): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#47 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#48 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#49 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#50 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#51 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(110): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#52 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#53 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#54 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#55 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#56 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#57 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#58 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#59 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(28): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#60 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding-&gt;handle(Object(Illuminate\Http\Request), Object(Closure))
+#61 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#62 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline-&gt;then(Object(Closure))
+#63 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel-&gt;sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#64 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(638): Illuminate\Foundation\Http\Kernel-&gt;handle(Object(Illuminate\Http\Request))
+#65 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(368): Illuminate\Foundation\Testing\TestCase-&gt;call('GET', 'http://localhos...', Array, Array, Array, Array)
+#66 C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php(108): Illuminate\Foundation\Testing\TestCase-&gt;get('http://localhos...')
+#67 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1346): Tests\Feature\QA\IdentityAndAccessFunctionalTest-&gt;test_roles_coordinadora_registro_y_docencia_acceden_segun_sus_permisos()
+#68 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(1383): PHPUnit\Framework\TestCase-&gt;invokeTestMethod('test_roles_coor...', Array)
+#69 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(521): PHPUnit\Framework\TestCase-&gt;runTest()
+#70 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(98): PHPUnit\Framework\TestCase-&gt;runBare()
+#71 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestCase.php(361): PHPUnit\Framework\TestRunner-&gt;run(Object(Tests\Feature\QA\IdentityAndAccessFunctionalTest))
+#72 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestCase-&gt;run()
+#73 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\Framework\TestSuite.php(379): PHPUnit\Framework\TestSuite-&gt;run()
+#74 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite-&gt;run()
+#75 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner-&gt;run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#76 C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application-&gt;run(Array)
+#77 {main}
+
+----------------------------------------------------------------------------------
+
+Vite manifest not found at: C:\Users\mayke\Downloads\Proyecto-QA\siga\public\build/manifest.json (View: C:\Users\mayke\Downloads\Proyecto-QA\siga\resources\views\components\layouts\dashboard.blade.php) (View: C:\Users\mayke\Downloads\Proyecto-QA\siga\resources\views\components\layouts\dashboard.blade.php)
+&#13;
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:46
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:183
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php:109</failure>
+      </testcase>
+      <testcase name="test_cierre_de_sesion_invalida_autenticacion_y_protege_rutas" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\IdentityAndAccessFunctionalTest.php" line="125" class="Tests\Feature\QA\IdentityAndAccessFunctionalTest" classname="Tests.Feature.QA.IdentityAndAccessFunctionalTest" assertions="5" time="0.094179"/>
+    </testsuite>
+    <testsuite name="Tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest.php" tests="5" assertions="17" errors="2" failures="0" skipped="0" time="1.766938">
+      <testcase name="test_bandeja_segrega_solicitudes_segun_el_escritorio_de_registro_o_docencia" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest.php" line="89" class="Tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest" classname="Tests.Feature.QA.InboxWorkflowAndStatusFunctionalTest" assertions="2" time="0.144098"/>
+      <testcase name="test_flujo_completo_de_estados_registro_docencia_publicacion_con_historial" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest.php" line="128" class="Tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest" classname="Tests.Feature.QA.InboxWorkflowAndStatusFunctionalTest" assertions="8" time="0.260751"/>
+      <testcase name="test_resolucion_curso_por_curso_y_publicacion_rsrec001_en_convalidacion" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest.php" line="187" class="Tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest" classname="Tests.Feature.QA.InboxWorkflowAndStatusFunctionalTest" assertions="2" time="0.677153">
+        <error type="Symfony\Component\Process\Exception\ProcessFailedException">Tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest::test_resolucion_curso_por_curso_y_publicacion_rsrec001_en_convalidacion&#13;
+Symfony\Component\Process\Exception\ProcessFailedException: The command ""C:\Program Files\nodejs\\node.EXE" C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\src/../bin/browser.cjs "-f file://C:\Users\mayke\AppData\Local\Temp\1724034525-0399805001796271341\command.js"" failed.
+
+Exit Code: 1(General error)
+
+Working directory: C:\Users\mayke\Downloads\Proyecto-QA\siga
+
+Output:
+================
+
+
+Error Output:
+================
+node:internal/modules/cjs/loader:1564&#13;
+  const err = new Error(message);&#13;
+              ^&#13;
+&#13;
+Error: Cannot find module 'puppeteer'&#13;
+Require stack:&#13;
+- C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\bin\browser.cjs&#13;
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1564:15)&#13;
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)&#13;
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)&#13;
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)&#13;
+    at Module._load (node:internal/modules/cjs/loader:1341:5)&#13;
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)&#13;
+    at Module.require (node:internal/modules/cjs/loader:1674:12)&#13;
+    at require (node:internal/modules/helpers:157:16)&#13;
+    at loadPuppeteer (C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\bin\browser.cjs:79:16)&#13;
+    at callChrome (C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\bin\browser.cjs:95:34) {&#13;
+  code: 'MODULE_NOT_FOUND',&#13;
+  requireStack: [&#13;
+    'C:\\Users\\mayke\\Downloads\\Proyecto-QA\\siga\\vendor\\spatie\\browsershot\\bin\\browser.cjs'&#13;
+  ]&#13;
+}&#13;
+&#13;
+Node.js v24.21.0&#13;
+
+&#13;
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\src\Browsershot.php:1144
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\src\Browsershot.php:736
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\laravel-pdf\src\Drivers\BrowsershotDriver.php:47
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\laravel-pdf\src\PdfBuilder.php:622
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\laravel-pdf\src\PdfBuilder.php:605
+C:\Users\mayke\Downloads\Proyecto-QA\siga\src\Shared\Export\Infrastructure\SpatiePdfExporter.php:52
+C:\Users\mayke\Downloads\Proyecto-QA\siga\src\StudentRequests\StudentRequest\Infrastructure\Documents\PdfTransferResolutionDocument.php:62
+C:\Users\mayke\Downloads\Proyecto-QA\siga\src\StudentRequests\StudentRequest\Application\UseCases\PublishStudentRequestUseCase.php:57
+C:\Users\mayke\Downloads\Proyecto-QA\siga\src\StudentRequests\StudentRequest\Presentation\Livewire\StudentRequestComponent.php:436
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Container\BoundMethod.php:36
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Container\Util.php:43
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Container\BoundMethod.php:96
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Container\BoundMethod.php:35
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Wrapped.php:23
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\HandleComponents\HandleComponents.php:593
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\HandleComponents\HandleComponents.php:225
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\LivewireManager.php:132
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\HandleRequests\HandleRequests.php:220
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php:46
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php:276
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Route.php:216
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php:835
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php:180
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php:137
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php:834
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php:813
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php:777
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Routing\Router.php:766
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php:200
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php:180
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php:137
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php:175
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php:144
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php:638
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportTesting\SubsequentRender.php:36
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportTesting\RequestBroker.php:34
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Mechanisms\HandleRequests\HandleRequests.php:147
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportTesting\RequestBroker.php:33
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportTesting\SubsequentRender.php:35
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportTesting\Render.php:24
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportTesting\SubsequentRender.php:34
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportTesting\SubsequentRender.php:16
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportTesting\Testable.php:264
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\livewire\livewire\src\Features\SupportTesting\Testable.php:231
+C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest.php:236</error>
+      </testcase>
+      <testcase name="test_asigna_fecha_manual_de_resolucion_futura_y_rechaza_fechas_pasadas" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest.php" line="252" class="Tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest" classname="Tests.Feature.QA.InboxWorkflowAndStatusFunctionalTest" assertions="5" time="0.158748"/>
+      <testcase name="test_exporta_bandeja_de_solicitudes_en_pdf_y_excel" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest.php" line="278" class="Tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest" classname="Tests.Feature.QA.InboxWorkflowAndStatusFunctionalTest" assertions="0" time="0.526187">
+        <error type="Symfony\Component\Process\Exception\ProcessFailedException">Tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest::test_exporta_bandeja_de_solicitudes_en_pdf_y_excel&#13;
+Symfony\Component\Process\Exception\ProcessFailedException: The command ""C:\Program Files\nodejs\\node.EXE" C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\src/../bin/browser.cjs "-f file://C:\Users\mayke\AppData\Local\Temp\2034096703-0114965001796271342\command.js"" failed.
+
+Exit Code: 1(General error)
+
+Working directory: C:\Users\mayke\Downloads\Proyecto-QA\siga
+
+Output:
+================
+
+
+Error Output:
+================
+node:internal/modules/cjs/loader:1564&#13;
+  const err = new Error(message);&#13;
+              ^&#13;
+&#13;
+Error: Cannot find module 'puppeteer'&#13;
+Require stack:&#13;
+- C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\bin\browser.cjs&#13;
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1564:15)&#13;
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)&#13;
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)&#13;
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)&#13;
+    at Module._load (node:internal/modules/cjs/loader:1341:5)&#13;
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)&#13;
+    at Module.require (node:internal/modules/cjs/loader:1674:12)&#13;
+    at require (node:internal/modules/helpers:157:16)&#13;
+    at loadPuppeteer (C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\bin\browser.cjs:79:16)&#13;
+    at callChrome (C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\bin\browser.cjs:95:34) {&#13;
+  code: 'MODULE_NOT_FOUND',&#13;
+  requireStack: [&#13;
+    'C:\\Users\\mayke\\Downloads\\Proyecto-QA\\siga\\vendor\\spatie\\browsershot\\bin\\browser.cjs'&#13;
+  ]&#13;
+}&#13;
+&#13;
+Node.js v24.21.0&#13;
+
+&#13;
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\src\Browsershot.php:1144
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\browsershot\src\Browsershot.php:736
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\laravel-pdf\src\Drivers\BrowsershotDriver.php:47
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\laravel-pdf\src\PdfBuilder.php:622
+C:\Users\mayke\Downloads\Proyecto-QA\siga\vendor\spatie\laravel-pdf\src\PdfBuilder.php:605
+C:\Users\mayke\Downloads\Proyecto-QA\siga\src\Shared\Export\Infrastructure\SpatiePdfExporter.php:52
+C:\Users\mayke\Downloads\Proyecto-QA\siga\src\Shared\Export\Infrastructure\SpatiePdfExporter.php:17
+C:\Users\mayke\Downloads\Proyecto-QA\siga\app\Livewire\Concerns\InteractsWithExports.php:36
+C:\Users\mayke\Downloads\Proyecto-QA\siga\src\StudentRequests\StudentRequest\Presentation\Livewire\StudentRequestComponent.php:896
+C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\InboxWorkflowAndStatusFunctionalTest.php:290</error>
+      </testcase>
+    </testsuite>
+    <testsuite name="Tests\Feature\QA\PrecedentsAndWaiverRulesFunctionalTest" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\PrecedentsAndWaiverRulesFunctionalTest.php" tests="3" assertions="13" errors="0" failures="0" skipped="0" time="1.246257">
+      <testcase name="test_coordinadora_crea_edita_y_elimina_reglas_de_levantamiento" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\PrecedentsAndWaiverRulesFunctionalTest.php" line="70" class="Tests\Feature\QA\PrecedentsAndWaiverRulesFunctionalTest" classname="Tests.Feature.QA.PrecedentsAndWaiverRulesFunctionalTest" assertions="6" time="0.198418"/>
+      <testcase name="test_comision_crea_precedente_y_valida_unicidad_institucion_curso_externo" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\PrecedentsAndWaiverRulesFunctionalTest.php" line="112" class="Tests\Feature\QA\PrecedentsAndWaiverRulesFunctionalTest" classname="Tests.Feature.QA.PrecedentsAndWaiverRulesFunctionalTest" assertions="5" time="0.880411"/>
+      <testcase name="test_comision_adjunta_documento_de_resolucion_a_un_precedente" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\PrecedentsAndWaiverRulesFunctionalTest.php" line="145" class="Tests\Feature\QA\PrecedentsAndWaiverRulesFunctionalTest" classname="Tests.Feature.QA.PrecedentsAndWaiverRulesFunctionalTest" assertions="2" time="0.167428"/>
+    </testsuite>
+    <testsuite name="Tests\Feature\QA\TransferRequestFunctionalTest" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\TransferRequestFunctionalTest.php" tests="4" assertions="12" errors="0" failures="0" skipped="0" time="0.685045">
+      <testcase name="test_estudiante_presenta_solicitud_de_convalidacion_con_varios_cursos" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\TransferRequestFunctionalTest.php" line="82" class="Tests\Feature\QA\TransferRequestFunctionalTest" classname="Tests.Feature.QA.TransferRequestFunctionalTest" assertions="5" time="0.260983"/>
+      <testcase name="test_vincula_automaticamente_precedente_aprobado_al_presentar_convalidacion" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\TransferRequestFunctionalTest.php" line="125" class="Tests\Feature\QA\TransferRequestFunctionalTest" classname="Tests.Feature.QA.TransferRequestFunctionalTest" assertions="2" time="0.148684"/>
+      <testcase name="test_rechaza_cursos_utn_duplicados_en_una_misma_solicitud_de_convalidacion" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\TransferRequestFunctionalTest.php" line="159" class="Tests\Feature\QA\TransferRequestFunctionalTest" classname="Tests.Feature.QA.TransferRequestFunctionalTest" assertions="4" time="0.137923"/>
+      <testcase name="test_sugiere_instituciones_de_origen_al_buscar_universidad" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\TransferRequestFunctionalTest.php" line="186" class="Tests\Feature\QA\TransferRequestFunctionalTest" classname="Tests.Feature.QA.TransferRequestFunctionalTest" assertions="1" time="0.137455"/>
+    </testsuite>
+    <testsuite name="Tests\Feature\QA\WaiverRequestFunctionalTest" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\WaiverRequestFunctionalTest.php" tests="5" assertions="23" errors="0" failures="0" skipped="0" time="0.833292">
+      <testcase name="test_estudiante_presenta_solicitud_de_levantamiento_con_adjunto_y_fecha_estimada" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\WaiverRequestFunctionalTest.php" line="90" class="Tests\Feature\QA\WaiverRequestFunctionalTest" classname="Tests.Feature.QA.WaiverRequestFunctionalTest" assertions="5" time="0.145138"/>
+      <testcase name="test_valida_campos_obligatorios_y_aceptacion_de_notas_en_boleta_slr002" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\WaiverRequestFunctionalTest.php" line="124" class="Tests\Feature\QA\WaiverRequestFunctionalTest" classname="Tests.Feature.QA.WaiverRequestFunctionalTest" assertions="6" time="0.157257"/>
+      <testcase name="test_valida_extension_y_tamano_maximo_de_archivo_adjunto" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\WaiverRequestFunctionalTest.php" line="145" class="Tests\Feature\QA\WaiverRequestFunctionalTest" classname="Tests.Feature.QA.WaiverRequestFunctionalTest" assertions="6" time="0.208640"/>
+      <testcase name="test_motor_de_reglas_aprueba_automaticamente_cuando_existe_regla_coincidente" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\WaiverRequestFunctionalTest.php" line="173" class="Tests\Feature\QA\WaiverRequestFunctionalTest" classname="Tests.Feature.QA.WaiverRequestFunctionalTest" assertions="3" time="0.169427"/>
+      <testcase name="test_impide_duplicar_un_levantamiento_ya_aprobado_para_el_mismo_curso" file="C:\Users\mayke\Downloads\Proyecto-QA\siga\tests\Feature\QA\WaiverRequestFunctionalTest.php" line="204" class="Tests\Feature\QA\WaiverRequestFunctionalTest" classname="Tests.Feature.QA.WaiverRequestFunctionalTest" assertions="3" time="0.152830"/>
+    </testsuite>
+  </testsuite>
+</testsuites>

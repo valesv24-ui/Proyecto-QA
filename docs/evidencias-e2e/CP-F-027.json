@@ -1,0 +1,33 @@
+{
+  "code": "CP-F-027",
+  "title": "Cambiar el estado de una solicitud desde la bandeja",
+  "status": "Éxito",
+  "steps": [
+    {
+      "name": "Iniciar sesión como Registro y abrir la bandeja",
+      "status": "Éxito",
+      "ms": 6428
+    },
+    {
+      "name": "La bandeja muestra una solicitud pendiente de revisión",
+      "status": "Éxito",
+      "ms": 101
+    },
+    {
+      "name": "Abrir el detalle desde el menú Acciones",
+      "status": "Éxito",
+      "ms": 1459
+    },
+    {
+      "name": "Escribir comentario y cambiar a «Verificada por Registro»",
+      "status": "Éxito",
+      "ms": 1301
+    },
+    {
+      "name": "La solicitud ya no figura como Pendiente de revisión",
+      "status": "Éxito",
+      "ms": 1249
+    }
+  ],
+  "date": "2026-12-03T20:50:12.152Z"
+}
