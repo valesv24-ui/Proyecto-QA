@@ -1,0 +1,60 @@
+Capturas de la evaluación heurística, cuentas Estudiante (estudiante@utn.ac.cr) y Registro
+Evaluador: Maykel Andrés Meoño González · 3 de diciembre de 2026
+
+01-espanol-evidencias: capturas válidas, con la interfaz en español.
+02-lighthouse: resultados de accesibilidad.
+04-registro: capturas de la cuenta Registro, con la interfaz en español.
+03-ingles-referencia: tomadas con APP_LOCALE=en (DEF-006). No usarlas como evidencia de la interfaz; se conservan por EN-07 (enlace vacío del menú).
+
+Archivo | Qué muestra
+------------------------------------------------------------
+01-espanol-evidencias/ES-01-login.png | Pantalla de inicio de sesión
+01-espanol-evidencias/ES-02-panel-principal.png | Panel principal (recuadro Solicitudes vacío)
+01-espanol-evidencias/ES-03-expediente-academico.png | Expediente académico
+01-espanol-evidencias/ES-04-menu-lateral-expandido.png | Menú lateral con Grupos y Reportes expandidos (Reporte 1, Reporte 2)
+01-espanol-evidencias/ES-05-levantamiento-errores-validacion.png | Levantamiento enviado vacío: errores de validación
+01-espanol-evidencias/ES-06-levantamiento-archivo-pesado-error.png | Archivo pesado.pdf seleccionado y error de documento obligatorio
+01-espanol-evidencias/ES-07-levantamiento-adjunto-notas-sin-aceptar.png | Adjunto PROYECTO QA.pdf y error de notas sin aceptar
+01-espanol-evidencias/ES-08-levantamiento-confirmacion-exito.png | Confirmación «Realizado con éxito»
+01-espanol-evidencias/ES-09-convalidacion-formulario.png | Nueva solicitud de convalidación
+01-espanol-evidencias/ES-10-mis-solicitudes.png | Mis solicitudes (estados Recibida en dos colores)
+01-espanol-evidencias/ES-11-detalle-solicitud.png | Detalle de la solicitud (Estado actual, Resultado del motor, historial)
+01-espanol-evidencias/ES-12-configuracion-perfil.png | Configuración del perfil (botones Guardar y Eliminar cuenta)
+01-espanol-evidencias/ES-13-403-roles.png | Página 403 al abrir /roles como estudiante
+01-espanol-evidencias/ES-14-menu-usuario-rol-coordinadora.png | Menú de usuario con el rol «Coordinadora Académica» en la cuenta de estudiante
+01-espanol-evidencias/ES-15-mis-solicitudes-busqueda-menu-contraido.png | Búsqueda «reci» en Mis solicitudes con el menú contraído
+01-espanol-evidencias/ES-16-eliminar-cuenta-confirmacion.png | Modal de confirmación al eliminar cuenta (pide contraseña)
+02-lighthouse/LH-01-levantamiento-navigation-96.png | Lighthouse Accesibilidad, levantamiento, modo Navigation: 96
+02-lighthouse/LH-02-convalidacion-snapshot-17de19.png | Lighthouse Accesibilidad, convalidación, modo Snapshot: 17 de 19 auditorías
+02-lighthouse/LH-03-mis-solicitudes-snapshot-15de19.png | Lighthouse Accesibilidad, Mis solicitudes, modo Snapshot: 15 de 19 auditorías
+02-lighthouse/LH-04-panel-principal-snapshot-10de11.png | Lighthouse Accesibilidad, panel principal (estudiante), modo Snapshot: 10 de 11 auditorías; falla la de contraste de colores
+02-lighthouse/LH-05-levantamiento-snapshot-19de20.png | Lighthouse Accesibilidad, levantamiento (estudiante), modo Snapshot: 19 de 20 auditorías; falla la de contraste de colores
+03-ingles-referencia/EN-01-panel-principal-menu-usuario.png | Panel principal con menú de usuario (en inglés)
+03-ingles-referencia/EN-02-login-error-credenciales.png | Login con credenciales incorrectas (en inglés)
+03-ingles-referencia/EN-03-expediente.png | Expediente académico (en inglés)
+03-ingles-referencia/EN-04-levantamiento-formulario.png | Formulario de levantamiento vacío (en inglés)
+03-ingles-referencia/EN-05-menu-reportes-expandido.png | Menú con Reports expandido: Report 1, Report 2 (en inglés)
+03-ingles-referencia/EN-06-levantamiento-errores-validacion.png | Errores de validación (en inglés)
+03-ingles-referencia/EN-07-levantamiento-archivo-pesado-enlace-vacio.png | Archivo pesado; la barra inferior muestra el enlace vacío «#» al pasar por Risks (en inglés)
+03-ingles-referencia/EN-08-mis-solicitudes.png | Mis solicitudes (en inglés)
+03-ingles-referencia/EN-09-detalle-solicitud.png | Detalle de una convalidación (en inglés)
+03-ingles-referencia/EN-10-expediente-2.png | Expediente académico, segunda toma (en inglés)
+03-ingles-referencia/EN-11-configuracion.png | Configuración del perfil (en inglés)
+03-ingles-referencia/EN-12-403-roles.png | Página 403 en /roles (en inglés)
+04-registro/RG-01-panel-principal.png | Panel principal de Registro: Solicitudes abiertas 4, Vencidas 0, Por vencer 1, Resueltas 2, y resumen por estado de levantamientos y convalidaciones
+04-registro/RG-02-bandeja-levantamientos.png | Bandeja de levantamientos con dos solicitudes pendientes de revisión (IDTEC02 Inglés II y MAT-101 Cálculo I); búsqueda vacía y botón Descargar
+04-registro/RG-03-bandeja-convalidaciones.png | Bandeja de convalidaciones: MAT-101 Cálculo I pendiente de revisión e ITI-224 «Resuelta por Docencia»
+04-registro/RG-04-detalle-levantamiento-pendiente.png | Detalle del levantamiento IDTEC02 Inglés II: justificación SLR-002, resultado del motor «Requiere revisión manual», Pendiente de revisión, fecha estimada 2026-12-10 y expediente del estudiante
+04-registro/RG-05-detalle-convalidacion-pendiente.png | Detalle de la convalidación MAT-101: tabla de cursos a convalidar con campos Código, Créditos y Nota vacíos, resolución Pendiente y botón «Guardar datos externos»
+04-registro/RG-06-historial-solicitudes-resueltas.png | Historial de solicitudes resueltas: ITI-301 Denegada e ITI-224 Aprobada
+04-registro/RG-07-detalle-solicitud-denegada.png | Detalle de la solicitud denegada ITI-301 Estructuras de Datos (resultado del motor «No procede»)
+04-registro/RG-08-historial-menu-grupos-reportes-expandido.png | Historial con la barra del navegador (127.0.0.1:8000/student-requests) y el menú con Grupos y Reportes expandidos (Reporte 1, Reporte 2)
+04-registro/RG-09-bandeja-menu-acciones-abierto.png | Bandeja de levantamientos con el menú «Acciones» abierto (única opción: «Ver detalle y documentos»)
+04-registro/RG-10a-detalle-parte-alta.png | Detalle de la solicitud, parte alta: datos, resultado del motor, estado actual y expediente del estudiante
+04-registro/RG-10b-detalle-parte-baja.png | Detalle de la solicitud, parte baja: comentario, botones «Verificada por Registro» y «Denegada», adjuntos, avance e historial
+01-espanol-evidencias/ES-17-login-error-credenciales.png | Login con credenciales incorrectas, en español: «Las credenciales no coinciden con nuestros registros.»
+04-registro/RG-12-bandeja-busqueda-MAT.png | Bandeja de levantamientos con «MAT» en Buscar: queda 1 de 1 registros
+04-registro/RG-13-bandeja-busqueda-2026.png | Bandeja de levantamientos con «2026» en Buscar: la búsqueda alcanza la columna de fecha
+04-registro/RG-14-bandeja-orden-curso.png | Columna «Curso» ordenada (icono ▲); con una sola fila no se aprecia el cambio de orden
+04-registro/RG-15-bandeja-descargar-opciones.png | Menú «Descargar»: Exportar a PDF y Exportar a Excel
+04-registro/RG-16-descarga-excel-solicitudes-xlsx.png | Descarga de solicitudes.xlsx (4,5 KB) completada en el navegador
