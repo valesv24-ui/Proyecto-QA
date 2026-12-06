@@ -1,0 +1,6 @@
+Proyecto QA - ISW-622 Pruebas de Software
+Grupo: QA-SIGA
+Integrantes: Valery Salas Vargas (Coordinadora) y Maykel Andres Meono Gonzalez
+
+Repositorio del proyecto:
+https://github.com/valesv24-ui/Proyecto-QA.git
